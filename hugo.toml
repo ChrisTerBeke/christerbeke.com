@@ -7,7 +7,7 @@ theme = "hugo-coder"
 [[headers]]
 for = "/*"
 [headers.values]
-Content-Security-Policy = "default-src 'self' 'unsafe-eval' 'unsafe-inline' githubusercontent.com;"
+Content-Security-Policy = "default-src 'self' 'unsafe-eval' 'unsafe-inline' google-analytics.com googletagmanager.com githubusercontent.com;"
 
 [params]
 author = "Chris ter Beke"
@@ -21,6 +21,9 @@ colorScheme = "auto"
 
 [taxonomies]
 tag = "tags"
+
+[params.googleTagManager]
+id = "G-NNMPKC7KTB"
 
 [markup]
 [markup.highlight]
