@@ -1,0 +1,30 @@
+# Chris ter Beke
+
+> Personal site of Chris ter Beke, Head of IT. About page, blog posts, and projects.
+
+## About
+
+- [About](https://christerbeke.com/about/): Career history, including Head of IT at IJsvogel Retail and earlier architecture and software roles.
+
+## Posts
+
+- [Posts](https://christerbeke.com/posts/): Blog index.
+- [On Subtraction](https://christerbeke.com/posts/on-subtraction/): Why removing features, parts, and processes is as important as adding them.
+- [On Requirements](https://christerbeke.com/posts/on-requirements/): How growing requirement lists add complexity, and how to question them.
+- [Terraform with YAML: Part 2](https://christerbeke.com/posts/terraform-with-yaml-part-2/): Dynamic blocks and other YAML patterns for Terraform.
+- [Guarantee unique keys in Terraform](https://christerbeke.com/posts/terraform-unique-keys/): Keeping keys unique when creating resources from lists of maps.
+- [Terraform with YAML: Part 1](https://christerbeke.com/posts/terraform-with-yaml-part-1/): Replacing HCL configuration with YAML.
+- [Creating a non-classic Google Cloud Global Load Balancer with Terraform](https://christerbeke.com/posts/gcp-non-classic-load-balancer/): Configuring a non-classic Global External HTTP(S) Load Balancer.
+- [A declarative approach for Dataflow Flex Templates](https://christerbeke.com/posts/gcp-dataflow-terraform/): Running Dataflow Flex Templates with Terraform.
+- [A minimal setup for a high availability service using Cloud Run](https://christerbeke.com/posts/gcp-cloud-run-highly-available/): Deploying a Cloud Run service in more than one region.
+
+## Projects
+
+- [Projects](https://christerbeke.com/projects/): Project index.
+- [Homey Remeha](https://christerbeke.com/projects/homey-remeha/): Homey app for Remeha Home thermostats, heat pumps, and boilers.
+- [Homey Uponor](https://christerbeke.com/projects/homey-uponor/): Homey app for Uponor Smatrix underfloor heating thermostats.
+- [tfversion](https://christerbeke.com/projects/tfversion/): Open source Terraform version manager.
+- [Cura Adapter Layer Heights](https://christerbeke.com/projects/cura-adaptive-layer-heights/): Ultimaker Cura feature that varies layer height from model geometry.
+- [Cura ThingiBrowser](https://christerbeke.com/projects/cura-thingibrowser-plugin/): Cura plugin that imports 3D models from online repositories.
+- [Homey Enphase](https://christerbeke.com/projects/homey-enphase/): Homey app for Enphase Envoy solar gateways.
+- [Kerbal Operating System](https://christerbeke.com/projects/kerbal-operating-system/): Scripts and mission profiles for Kerbal Operating System.
