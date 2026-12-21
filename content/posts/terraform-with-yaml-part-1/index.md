@@ -5,7 +5,7 @@ tags = ["Google Cloud Platform", "Terraform", "YAML"]
 canonicalUrl = "https://xebia.com/blog/terraform-with-yaml-part-1"
 +++
 
-> This post is the first in a series of three about supercharging your Terraform setup using YAML.
+> This post is the first in a series of two about supercharging your Terraform setup using YAML.
 
 Terraform is one of the most common tools to provision infrastructure from code or configuration.
 However it's using a custom language called [HCL (Hashicorp Configuration Language)](https://github.com/hashicorp/hcl).
@@ -167,5 +167,4 @@ As you can see, with minimal extra code, we can now provision as many buckets as
 ## Up next
 
 Now we have a basic understanding of the benefits of using YAML configuration files in your Terraform code.
-In the next post in this series we will dive into more advanced topics, like how to deal with nested loops, creating multiple resource types from a single YAML configuration, and dynamic variable injection and templating.
-As a bonus we will look into validating YAML files using a schema to get early feedback on the configuration without having to run a Terraform plan.
+In the [next post](/posts/terraform-with-yaml-part-2/) we dive into more advanced topics, like dynamic blocks and creating multiple resource types from a single YAML configuration.

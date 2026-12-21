@@ -4,5 +4,6 @@ title = "Homey Remeha"
 tags = ["Open Source", "Homey"]
 +++
 
-The [Homey Remeha Home App](https://github.com/ChrisTerBeke/homey-remeha) adds support for [Remeha Home](https://www.remeha.nl/product/etwist-app-vernieuwd) to [Homey](https://homey.app/en-us/).
-This allows you to monitor and control your Remeha thermostat, heat pump or gas boiler.
+This project is archived. The [Homey Remeha Home App](https://github.com/ChrisTerBeke/homey-remeha) added support for [Remeha Home](https://www.remeha.nl/product/etwist-app-vernieuwd) to [Homey](https://homey.app/en-us/), so you could monitor and control a Remeha thermostat, heat pump or gas boiler.
+
+The app is deprecated in favor of the official [WarmteWizard](https://homey.app/nl-nl/app/com.dnetlabs.warmtewizard/WarmteWizard/) app.

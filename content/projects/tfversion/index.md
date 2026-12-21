@@ -5,9 +5,10 @@ tags = ["Open Source", "Terraform"]
 +++
 
 [tfversion](https://tfversion.xyz) is an open source Terraform version management tool.
-As consultant in the field of Cloud and Infrastructure, we use multiple versions of Terraform on a daily basis.
-We found that existing tools to easily switch between versions were not intuitive or maintained well.
-So together with [Bruno Schaatsbergen](https://bschaatsbergen.com), we built our own.
+While working as a consultant in Cloud and Infrastructure, switching between Terraform versions was a daily need.
+Existing tools to switch versions were not intuitive or maintained well, so together with [Bruno Schaatsbergen](https://bschaatsbergen.com), we built our own.
+
+The latest release is [v0.2.1](https://github.com/tfversion/tfversion/releases/tag/v0.2.1) from August 2024.
 
 The easiest way to get started with `tfversion` is using Homebrew:
 
@@ -15,15 +16,15 @@ The easiest way to get started with `tfversion` is using Homebrew:
 brew install tfversion/tap/tfversion
 ```
 
-Then you can run the following commands to install and use a version:
+Then you can run the following commands to install and use the latest stable version:
 
 ```bash
-tfversion install 1.7.3
+tfversion install --latest
 
 # better: put this in your `ZSH` or `Bash` profile
 export PATH="$HOME/.tfversion/bin:$PATH"
 
-tfversion use 1.7.3
+tfversion use --latest
 ```
 
 A full usage guide can be found on the [official website](https://tfversion.xyz).

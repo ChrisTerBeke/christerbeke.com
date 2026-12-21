@@ -4,5 +4,6 @@ title = "Homey Enphase"
 tags = ["Open Source", "Homey"]
 +++
 
-The [Homey Enphase App](https://github.com/ChrisTerBeke/homey-enphase) adds support for [Enphase Envoy](https://www4.enphase.com/nl-nl/producten-en-services/envoy) gateways to [Homey](https://homey.app/en-us/).
-This allows you to track solar production in Homey, and create automations based on it.
+This project is archived. The [Homey Enphase App](https://github.com/ChrisTerBeke/homey-enphase) added support for [Enphase Envoy](https://www4.enphase.com/nl-nl/producten-en-services/envoy) gateways to [Homey](https://homey.app/en-us/), so you could track solar production in Homey and create automations based on it.
+
+The app is deprecated because [DiedB/Homey-SolarPanels](https://github.com/DiedB/Homey-SolarPanels) supports newer Enphase systems.

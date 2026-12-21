@@ -5,7 +5,7 @@ tags = ["Google Cloud Platform", "Terraform", "YAML"]
 canonicalUrl = "https://xebia.com/blog/terraform-with-yaml-part-2"
 +++
 
-> This post is the second in a series of three about supercharging your Terraform setup using YAML.
+> This post is the second in a series of two about supercharging your Terraform setup using YAML.
 
 In part one of this series we learned how to use YAML to simplify the configuration of Terraform resources.
 We mainly focussed on reducing syntax overhead of the HCL language and making the configuration accessible to non-infra engineers.
@@ -157,8 +157,6 @@ resource "google_storage_bucket_iam_member" "admins" {
 One pattern used here is to group configuration together in YAML and spread it out over multiple Terraform resources.
 This reduces the amount of locations in the code you need to touch in order to change your infrastructure.
 
-## Up next
+## Wrapping up
 
-Now we know the basics of YAML in Terraform, as well as some more advanced situation that it can be useful in.
-In the next and final part of this series, we will dive into templating and schema validation.
-We'll also have a quick look at how to automate the injection of YAML config files using Terragrunt.
+These two posts cover the basics of YAML in Terraform, plus a few more advanced patterns where that configuration is useful.
