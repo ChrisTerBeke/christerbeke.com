@@ -9,10 +9,10 @@ git submodule update --init --recursive
 hugo
 ```
 
-GitHub Actions checks that build on pull requests and on `main`. Observed Cloudflare Pages deploys currently match the committed `public/` tree. After Pages is switched to build from source, use:
+GitHub Actions checks that build on pull requests and on `main`. Cloudflare Pages builds the site with Hugo:
 
-- Build command: `./scripts/pages-build.sh`
+- Build command: `git submodule update --init --recursive && hugo`
 - Build output directory: `public`
 - Environment variable: `HUGO_VERSION=0.161.1`
 
-`public/` stays committed until that Pages build is in place.
+`public/` is generated at build time and is not committed.
