@@ -11,14 +11,14 @@ As Head of IT, I am responsible for overseeing the organization's technology inf
 ## Lead Architect @ IJsvogel Retail (2024 - 2025)
 
 [IJsvogel Retail](https://ijsvogelretail.nl) is the leading retailer in the Netherlands for pet supplies, with over 170 stores and multiple e-commerce channels.
-As Lead Architect, I am responsible for the architecture of the IT landscape, which includes an e-commerce platform, data platform and integration platforms.
+As Lead Architect, I was responsible for the architecture of the IT landscape, which included an e-commerce platform, data platform and integration platforms.
 
 ## Cloud Consultant @ Xebia Cloud (2022 - 2024)
 
 [Xebia Cloud](https://xebia.com/digital-transformation/cloud/) organizes your cloud journey, develops cloud native solutions, trains your teams, and provides managed cloud services.
 As cloud consultant, I help customers in different industries bring their applications to the cloud, specifically focussing on Google Cloud Platform.
 
-[Read my articles on xebia.com](https://xebia.com/blog/author/chris-ter-beke/)
+[Read my articles on xebia.com](https://xebia.com/authors/chris-ter-beke/)
 
 [Professional Cloud Architect Certification](https://www.credential.net/0345e4e9-4a78-4481-a203-d8b464c0e181)
 
