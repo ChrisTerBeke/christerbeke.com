@@ -17,8 +17,18 @@ jobs:
       - name: Setup Hugo
         uses: peaceiris/actions-hugo@v3
         with:
-          hugo-version: "0.161.1"
+          hugo-version: "0.172.4"
           extended: true
+
+      - name: Setup Dart Sass
+        env:
+          DART_SASS_VERSION: "2.2.0"
+        run: |
+          curl -sfL -o /tmp/dart-sass.tgz \
+            "https://github.com/sass/dart-sass/releases/download/${DART_SASS_VERSION}/dart-sass-${DART_SASS_VERSION}-linux-x64.tar.gz"
+          mkdir -p "$HOME/.local"
+          tar -C "$HOME/.local" -xf /tmp/dart-sass.tgz
+          echo "$HOME/.local/dart-sass" >> "$GITHUB_PATH"
 
       - name: Build site
         run: hugo
