@@ -9,7 +9,7 @@ build:
 	git submodule update --init --recursive
 	hugo
 
-# Same command Cloudflare Pages should run once the project builds from source.
+# Same command Cloudflare Pages runs for production and preview builds.
 pages:
 	./scripts/pages-build.sh
 
