@@ -6,7 +6,7 @@ on:
   pull_request:
 
 jobs:
-  build:
+  build_and_preview:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout with theme submodule
