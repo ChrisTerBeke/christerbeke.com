@@ -21,6 +21,7 @@
 ## Projects
 
 - [Projects](https://christerbeke.com/projects/): Project index.
+- [Nomad on GCP](https://christerbeke.com/projects/nomad-on-gcp/): Terraform reference implementation of HashiCorp Nomad on Google Cloud Platform.
 - [Homey Remeha](https://christerbeke.com/projects/homey-remeha/): Homey app for Remeha Home thermostats, heat pumps, and boilers.
 - [Homey Uponor](https://christerbeke.com/projects/homey-uponor/): Homey app for Uponor Smatrix underfloor heating thermostats.
 - [tfversion](https://christerbeke.com/projects/tfversion/): Open source Terraform version manager.
