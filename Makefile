@@ -1,17 +1,17 @@
-.PHONY: all
+.PHONY: all build pages dev create
 
-all: build deploy
+all: build
 
 dev:
 	hugo server -D
 
 build:
+	git submodule update --init --recursive
 	hugo
-	git add -A
-	git commit -am "Hugo build"
 
-deploy:
-	git push
+# Same command Cloudflare Pages should run once the project builds from source.
+pages:
+	./scripts/pages-build.sh
 
 create:
 	hugo new posts/$(slug)/index.md
