@@ -3,6 +3,8 @@ date = 2023-12-05T08:41:01+01:00
 title = "On Requirements"
 +++
 
+> This post is the first in a series of five: Question, Delete, Simplify, Accelerate, Automate. Next: [On Subtraction](/posts/on-subtraction/).
+
 When working in growing companies, you'll start to notice that the amount of requirements grows as well.
 Often these requirements are fuzzy, and it is unclear who wrote them.
 Before you know it, your product has all kinds of complexity from requirements that were never necessary.

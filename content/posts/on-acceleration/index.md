@@ -3,6 +3,8 @@ date = 2026-12-25T09:00:00+01:00
 title = "On Acceleration"
 +++
 
+> This post is the fourth in a series of five: Question, Delete, Simplify, Accelerate, Automate. Previous: [On Simplification](/posts/on-simplification/). Next: [On Automation](/posts/on-automation/).
+
 A growing company often tries to go faster by adding more.
 More features, more meetings and more process feel like progress. Together they become drag.
 Acceleration means taking that drag out.

@@ -3,6 +3,8 @@ date = 2026-12-25T08:00:00+01:00
 title = "On Simplification"
 +++
 
+> This post is the third in a series of five: Question, Delete, Simplify, Accelerate, Automate. Previous: [On Subtraction](/posts/on-subtraction/). Next: [On Acceleration](/posts/on-acceleration/).
+
 Questioning a requirement and deleting a feature, part or process is not the end of the work.
 What you kept is often still harder to use than it needs to be.
 Simplify what remains.
