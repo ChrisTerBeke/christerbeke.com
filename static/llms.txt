@@ -9,6 +9,9 @@
 ## Posts
 
 - [Posts](https://christerbeke.com/posts/): Blog index.
+- [On Automation](https://christerbeke.com/posts/on-automation/): When to automate repeated work, and when not to automate everything.
+- [On Acceleration](https://christerbeke.com/posts/on-acceleration/): Why going faster means removing drag, not adding more features, meetings, or process.
+- [On Simplification](https://christerbeke.com/posts/on-simplification/): What to simplify after a feature, part, or process has been deleted.
 - [On Subtraction](https://christerbeke.com/posts/on-subtraction/): Why removing features, parts, and processes is as important as adding them.
 - [On Requirements](https://christerbeke.com/posts/on-requirements/): How growing requirement lists add complexity, and how to question them.
 - [Terraform with YAML: Part 2](https://christerbeke.com/posts/terraform-with-yaml-part-2/): Dynamic blocks and other YAML patterns for Terraform.
