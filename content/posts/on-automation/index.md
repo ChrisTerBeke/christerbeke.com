@@ -6,7 +6,7 @@ title = "On Automation"
 Automation is useful when the same work is repeated and still necessary.
 Question the requirement first, delete what you can, simplify what is left, and take out the drag.
 If you skip those steps, automation will only run a mess faster.
-Automate the remaining work that is clear, stable and still needed.
+Automate the work that remains when it is clear, stable and still needed.
 Do not automate everything.
 Some work needs a person to decide, to talk or to stop.
 When a repeated task is small and still required, automate it so people can spend their time on the work that still needs them.
