@@ -32,11 +32,29 @@ Stable means the task does not change every time someone asks a new question.
 Still needed means the result is used, not merely produced.
 If any of those is missing, fix that first. Do not automate the uncertainty.
 
+Automation is an addition, and the earlier steps warned against adding a platform, a process, or a tool.
+It is allowed here because the work it takes over survived all of those steps and still has to be done.
+It removes repetition that nothing earlier could remove.
+Added any sooner, the same automation would be one more layer on top of work that nobody had questioned.
+That is why it is allowed only last.
+Being allowed does not make it permanent. When the reason for the task is gone, delete the automation like anything else.
+
 Do not automate everything.
 A decision that depends on context still needs a person.
 A conversation that changes the work still needs a person.
 A stop, when the repeated task should no longer run, still needs a person.
 Automating those moments freezes today's habit into tomorrow's requirement.
+
+One piece of work can contain both.
+The same steps repeat every time, and somewhere between them a person decides, has a conversation, or stops the work.
+Separate the two. Automate the steps that repeat, and leave that moment with the person.
+A decision does not become a repeated task because the steps around it repeat.
+A single decision in the middle is also no reason to keep doing every other step by hand.
+
+The stop belongs to the named owner of the requirement.
+They know why the task exists, so they can say when it no longer has to.
+They can hand the stop to someone else, but that is again a specific person, not a department, a team or a role.
+If nobody can say who may stop it, the automation has become a requirement without an owner.
 
 When a repeated task is small, clear, and still required, automate it.
 Then watch whether people still have to repair, explain, or redo what it produces.
