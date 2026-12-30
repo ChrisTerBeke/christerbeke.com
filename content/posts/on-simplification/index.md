@@ -29,6 +29,22 @@ If the product offers several options that do the same job, keep the one that is
 If work moves from person to person and the handoff does not add a decision, remove the handoff.
 Flexibility that nobody uses is not a feature. It is leftover complexity with a nicer name.
 
+Options do the same job when anyone can swap one for the other and end up with the same result.
+Then one of them is enough.
+Two options do a different job when removing one leaves someone unable to do what the product still has to offer.
+That is a difference the product needs, and it can stay.
+It has to earn its place with a reason, the same way a requirement does. That both options have always been there is not a reason.
+
+An unused leftover can look like something to simplify.
+First ask if the product can live without it. If it can, delete it.
+That is the previous step, and it was not finished. Do not make a tidier version of something that should be gone.
+If the feature itself is still needed and only has too many ways in, keep the feature and simplify the ways in.
+
+A handoff that adds no decision can still be a check.
+If the person who receives the work catches a real mistake before it goes further, the handoff does something. Keep it.
+If they only pass the work along, remove it.
+When a handoff stays and people wait too long for it, that is a question for the next step.
+
 The common failure is to call a new layer simplification.
 A platform, a process, or a tool can make the leftover mess easier to operate, and the mess is still there.
 Now there is one more thing to learn, one more place where work waits, and one more requirement to question later.

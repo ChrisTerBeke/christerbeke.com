@@ -24,7 +24,7 @@ Questions you can ask to determine this include:
 - Does it add user value to your product or service?
 - Does it conflict with other requirements?
 
-If the answer to any of these questions is no, then ignore or refine the requirement.
+If the requirement fails any of these questions, then ignore or refine it.
 
 Common sense is the first check because a requirement can be detailed and still be unreasonable.
 User value is the second check because a requirement that helps no user still costs the team that has to keep it.
@@ -33,6 +33,12 @@ Conflict is the third check because two requirements can each look fine and stil
 Refining is not the same as accepting the current wording.
 If the need is real but the requirement describes one implementation, rewrite it until it says what must be true.
 If the need is not real, do not refine it into a smaller version of the same mistake. Ignore it.
+
+The question that failed tells you where to look.
+When a requirement fails on common sense, look for the need behind it. If there is one and only the wording is unreasonable, refine it. If nobody can say what the need is, ignore it.
+When it fails on user value, ignore it, unless it protects something the product must protect. In that case, rewrite it until it says what that is.
+When it conflicts with another requirement, compare the needs behind both. If only one need is real, ignore the other requirement. If both are real, refine the wording until both can be true.
+Leaving the conflict in place is the one answer that does not help, because the product then has to carry it.
 
 A requirement that survives these questions still needs a reason to exist.
 Write that reason down with the requirement.
@@ -57,6 +63,11 @@ They are there so the discussion has an owner.
 If they cannot explain why the requirement still matters, that is a reason to ignore or refine it.
 If they leave and nobody takes the requirement over, treat that as a missing owner, not as proof that the requirement must stay forever.
 
+The written reason belongs to the named person as well.
+They are the one who can say whether it still holds. When it no longer does, the requirement is questioned again.
+A handover therefore has to include the reason, not only the text of the requirement.
+Someone who receives a requirement without its reason can only repeat it. They cannot defend it, change it, or retire it.
+
 ## Minimize the amount of non-functional requirements
 
 Over time, the amount of non-functional requirements grows. These are requirements that do not target end-users of the product or service.
@@ -73,6 +84,15 @@ A recommendation still carries the reason it exists.
 A team can follow it when it fits, and choose another tool or way-of-working when that fits better.
 If the recommendation is ignored, the team should be able to say why.
 That is different from a hard requirement that no longer has an owner and still blocks the work.
+
+Some non-functional rules do stay requirements.
+Look at what is lost when a team does not follow the rule.
+If the product would stop protecting something it must protect, such as the safety of its users, their data, or a legal obligation, the rule is a requirement. A better fit with the team's culture does not change that.
+If the only thing lost is that one team works differently from another, the rule is a recommendation.
+One topic can contain both. That user data must be protected is a requirement. That every team protects it with the same tool is a recommendation, as long as the other tool protects it too.
+
+A non-functional rule that stays a requirement follows the same rules as any other. It has a written reason and the name of a person.
+If the name is missing, find an owner. A missing name is not permission to drop the protection.
 
 Question the requirement, name the person who owns it, and keep non-functional rules from becoming a second product.
 What remains after that is smaller, and easier to judge when you start removing what is already there.

@@ -33,5 +33,24 @@ Adding back is how you learn what was actually missed.
 Add back only what people miss, not everything you removed because the removal felt sudden.
 If nothing comes back, you stayed on the safe side of the line and left the product heavier than it needed to be.
 
+People can miss two different things.
+One is a capability. Someone can no longer do something the product still has to offer. Add that back.
+The other is a habit. Someone was used to an option, a step, or a meeting, and the result is still there without it. Do not add that back.
+Both sound the same when they are reported, so ask what can no longer be done.
+If the answer is nothing, what they miss is the old way of working.
+
+Adding back only works when the deleted thing can return.
+Some deletions cannot be undone. Data that has been erased does not come back because someone misses it.
+There, you cannot find the line by crossing it.
+Know what will be lost before you delete, and have a better reason than the hope that nobody will miss it.
+This limit covers only the part that cannot return. It is not an excuse to keep everything around it.
+Whatever can come back, delete as freely as before.
+
+Deleting a feature is also not the same as retiring the requirement behind it.
+A requirement is retired when its reason is gone, and the person whose name is on it is the one to say so.
+If the requirement still stands, something has to meet it, but that does not have to be the feature you have today.
+A requirement you kept is no excuse to keep every feature that was ever built for it.
+A feature you deleted is no quiet way around a requirement that still has a reason.
+
 Subtraction comes after questioning because you should not delete a requirement you have not examined, and you should not keep a thing only because it was never questioned.
 What you keep after deletion is the material for the next step: making what remains simpler.

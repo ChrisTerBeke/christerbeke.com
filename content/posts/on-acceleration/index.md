@@ -24,8 +24,17 @@ If you try to go faster before those steps, you only move the leftover complexit
 Drag is rarely one large obstacle.
 It is the approval that no longer changes the decision.
 It is the rework that happens because the handoff was unclear.
-It is the coordination meeting that exists because the process was never simplified.
+It is the coordination meeting that is still held after the process has become simple.
 Each one looks responsible on its own. Together they make a small piece of work take a long time.
+
+Unfinished simplification is something else, and it does not belong in this step.
+If the path still has steps that do not change the result, options that do the same job, or handoffs that only pass work along, go back and simplify it.
+If the path is clear and people still wait, redo work, or meet to coordinate, that is the drag to remove here.
+
+The same split applies to rework.
+Work that is redone because the path itself is complicated goes back to simplification.
+Work that is redone because a check caught a real mistake is the check doing its job.
+The rework to remove here happens on a clear path. The work was passed on without saying what was decided, or it started before the decision it depends on, and now it has to be done again.
 
 The failure mode is to treat that waiting as a reason to add.
 A new meeting is added to coordinate the meetings.
@@ -36,5 +45,13 @@ None of that removes the drag. It gives the drag a new place to hide.
 Remove the wait, the rework, and the coordination that no longer protect anything useful.
 Leave the checks that still prevent a real mistake.
 If you cannot say what a wait protects, it is drag.
+
+From the outside, a wait and a check look the same. In both cases the work stops until someone responds.
+The difference is what that response can still do.
+If it can still change the decision, or stop a mistake that would otherwise go through, it is a check.
+If the decision has already been made and the response only confirms it, it is a wait.
+Ask the person who owns the approval which mistake it prevents. That someone likes to be informed is not a mistake it prevents.
+A slow check is still a check. Remove the waiting around it, and leave the check itself.
+
 Acceleration follows simplification because a clear, smaller path can move, and a complicated path only gets more expensive when you push it harder.
 When the remaining work moves without that drag, the last step is to stop repeating by hand what no longer needs a person.
